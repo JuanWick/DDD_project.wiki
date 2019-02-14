@@ -1,6 +1,6 @@
 Welcome to the DDD_project wiki!
 
-**Business rules : **
+**Business rules :**
 
 * Liste des consutants recruteurs
 * Planifier un entretien (+CRUD) 
